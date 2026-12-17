@@ -5,7 +5,7 @@ from pathlib import Path
 
 LINE = (
     "I ate the last cookie to end our 47-hour politeness standoff; "
-    "Uncle Ray now introduces me as: the executioner."
+    "Uncle Ray introduces me each Christmas as: executioner."
 )
 
 
